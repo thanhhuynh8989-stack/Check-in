@@ -11,7 +11,7 @@ const STORAGE_KEY = 'pwa-install-dismissed-at';
 const BANNER_ID = 'pwa-install-banner';
 
 const defaults = {
-  appName: document.title || 'Web app',
+  appName: document.title || 'Check-in',
   snoozeDays: 7, // sau khi bấm "Để sau", sau bao nhiêu ngày thì hỏi lại
   serviceWorkerUrl: '/sw.js', // đặt null nếu không muốn tự đăng ký service worker
   delayMs: 1500, // chờ một chút rồi mới hiện banner cho đỡ gây phiền
