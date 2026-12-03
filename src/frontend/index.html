@@ -8,6 +8,10 @@
   <script src="https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js"></script>
   <!-- 🆕 1. Nhúng CSS Bottom Sheet (Đặt ở thẻ <head>) -->
   <link rel="stylesheet" href="gps-guide-modal.css">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-title" content="Hồ sơ ĐATN">
+  <link rel="manifest" href="/manifest.webmanifest">
+    <meta name="theme-color" content="#4F46E5">
 </head>
 <body>
   <div class="app-container">
@@ -112,5 +116,9 @@
   <!-- 🆕 2. Nhúng JS Module (Đặt cuối <body>, NGAY TRƯỚC file app.js) -->
   <script src="gps-guide-modal.js"></script>
   <script src="js/app.js"></script>
+  <script type="module">
+  import { initPWAInstall } from '/pwa-install.js';
+  initPWAInstall({ appName: 'Check-in' });
+</script>
 </body>
 </html>
