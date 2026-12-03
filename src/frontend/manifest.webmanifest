@@ -1,7 +1,7 @@
 {
-  "name": "Tên đầy đủ của web app",
-  "short_name": "Web app",
-  "description": "Mô tả ngắn về web app của bạn",
+  "name": "Điểm danh tham dự",
+  "short_name": "Check-in",
+  "description": "Sử dụng điểm danh Lớp học ,cuộc họp hoặc lao động ngay tại cơ sở.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
